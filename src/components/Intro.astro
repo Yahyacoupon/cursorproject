@@ -1,0 +1,53 @@
+---
+const {
+    text1 = "We are a studio of",
+    text2 = "arhitects & designers",
+    text3 = "creating spaces that inspire nature, minimalism and style for luxury brands",
+    Img1 = "https://images.pexels.com/photos/4067759/pexels-photo-4067759.jpeg",
+    Img2 = "https://images.pexels.com/photos/26756095/pexels-photo-26756095.jpeg",
+    bgColor = "bg-white",
+    sectionId = "intro-section"
+} = Astro.props
+---
+
+    <!--Intro section -->
+    <section id= {sectionId} class=`min-h-screen w-full px-8 py-[100px] text-gray-800 relative ${bgColor}`>
+        <div class="lines-bg-wrap absolute inset-0 top-[0%] flex flex-col gap-[4rem] justify-end">
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+        </div>
+        <div class="container flex flex-col justify-between w-full h-screen relative z-10">
+            <h2 id="intro-title" class="font-satoshi text-[5vw] tracking-tight leading-[1.1]">{text1} <span class="opacity-50">{text2}</span> {text3}</h2>
+            <div class="image-wrapper w-full flex justify-between items-end flex-row-reverse relative">
+                <div class="image-left grayscale-100 w-[300px] aspect-[1/1.2] bg-center bg-cover" style= "background-image: url('{Img1}');">
+                    <img src={Img1} alt="" class=" w-full h-full object-cover object-center">
+                </div>
+                <div class="image-left grayscale-100 w-[200px] bg-cover" >
+                    <img src={Img2} alt="" class=" w-full h-full object-cover object-center">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        import gsap from "gsap"
+    
+        // let textGrab = document.getElementById("intro-title");
+        // let splitT = SplitText.create(textGrab, {type:"chars, lines, words"});
+      
+    
+        gsap.from(["#intro-about h1"], {
+                yPercent:100,
+                opacity:0,
+                duration:0.8,
+                stagger:{
+                    each:0.08,
+                }
+            })
+      </script>

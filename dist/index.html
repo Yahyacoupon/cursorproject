@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-sckkx6r4> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="generator" content="Astro v5.13.2"><title>Welcome page</title><link rel="stylesheet" href="/_astro/about.DBeYYYJR.css"></head> <body data-astro-cid-sckkx6r4> <nav class="bg-white/10 backdrop-blur-md border-b border-white/30 shadow top-0 z-50 absolute w-full top-0 left-0"> <div class="max-w-[80rem] mx-auto px-6 py-4 flex items-center justify-between"> <div class="flex items-center space-x-2"> <span class="text-2xl font-bold text-blue-600">Logo</span> </div> <ul class="flex space-x-8 text-lg font-medium"> <li><a href="/" class="text-white hover:text-blue-600 transition">Home</a></li> <li><a href="/about" class="text-white hover:text-blue-600 transition">About</a></li> <li><a href="/products" class="text-white hover:text-blue-600 transition">Products</a></li> <li><a href="/contact" class="text-white hover:text-blue-600 transition">Contact</a></li> </ul> </div> </nav>  <section class="flex flex-col items-center justify-center min-h-[100vh] bg-gradient-to-b from-blue-500 to-indigo-700 text-white text-center p-8 rounded-lg shadow-lg"> <div class="container-large text-center flex flex-col justify-center items-center"> <h1 id="hero-title" class="text-5xl font-extrabold mb-4">Creative development in one</h1> <p id="hero-desc" class="text-xl mb-6 max-w-xl">We are changing the way yout think about development by using modern tools and techniques.</p> <a id="hero-btn" href="https://google.com/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-white text-blue-600 font-semibold rounded-full shadow hover:bg-blue-100 transition">See in Action</a> </div> </section> <script type="module">
+
+  import { gsap } from "gsap";
+      
+  import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  // ScrollSmoother requires ScrollTrigger
+  import { ScrollSmoother } from "gsap/ScrollSmoother";
+  import { SplitText } from "gsap/SplitText";
+
+  gsap.registerPlugin(ScrambleTextPlugin,ScrollTrigger,ScrollSmoother,SplitText);
+
+
+  gsap.from([
+    '#hero-title',
+    '#hero-desc',
+    '#hero-btn'
+  ], {
+    opacity: 0,
+    y: 40,
+    stagger: 0.2,
+    duration: 0.8,
+    ease: 'power2.out'
+  });
+</script>   </body></html>

@@ -2,6 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import Welcome from '../components/Welcome.astro';
 import HeroSection from '../components/HeroSection.astro';
+import Intro from '../components/Intro.astro';
+import TeamCard from '../components/TeamCard.astro';
 ---
 
 <Layout>
@@ -11,4 +13,79 @@ import HeroSection from '../components/HeroSection.astro';
         buttonText="See in Action"
         buttonLink="/products"
     />
+    <section class="h-screen w-full flex justify-center items-center">
+        <h2 class="title-expo text-[4vw] tracking-tight">We help businesses scale with automation</h2>
+    </section>
+
+    <Intro 
+        text1="Inspired by"
+        text2="nature, philosophy, & design"
+        text3="we creative immersive digital experiences for brands that appreciate design *–––"
+        Img1="https://images.pexels.com/photos/21207686/pexels-photo-21207686.png"
+        Img2="https://images.pexels.com/photos/11141930/pexels-photo-11141930.jpeg"
+        bgColor="bg-orange-100",
+        sectionId="intro-about"
+    />
+
+    <!--Team member card -->
+    <section class="team-section px-8 py-[100px]">
+        <div class="header-wrap">
+            <h2 class="heading-2">Awwward winning * team</h2>
+        </div>
+        <div class="spacer-large"></div>
+        <div class="team-grid grid grid-cols-3 gap-x-4 gap-y-8">
+            <TeamCard 
+                name="Joseph Becka"
+                role="CTO"
+            />
+            <TeamCard 
+                image="https://images.pexels.com/photos/3026281/pexels-photo-3026281.jpeg"
+                name="Samuels J"
+                role="Visual Designer"
+            />
+            <TeamCard 
+                image="https://images.pexels.com/photos/27553716/pexels-photo-27553716.jpeg"
+                name="Carli Denivers"
+                role="Creative Director"
+            />
+            <TeamCard 
+                image="https://images.pexels.com/photos/21555930/pexels-photo-21555930.jpeg"
+                name="Martha Evans"
+                role="Marketing & Sales"
+            />
+            <TeamCard 
+                image="https://images.pexels.com/photos/11426450/pexels-photo-11426450.jpeg"
+                name="Carol Jenkins"
+                role="Art director"
+            />
+
+        </div>
+
+    </section>
+
+    
 </Layout>
+
+
+
+<!-- <script type="module">
+
+    import { gsap } from "gsap";
+        
+    import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+    // ScrollSmoother requires ScrollTrigger
+    import { ScrollSmoother } from "gsap/ScrollSmoother";
+    import { SplitText } from "gsap/SplitText";
+  
+    gsap.registerPlugin(ScrambleTextPlugin,ScrollTrigger,ScrollSmoother,SplitText);
+  
+  
+    gsap.from(".title-expo", {
+      opacity: 0,
+      y: 40,
+      duration: 0.8,
+      ease: 'power2.out',
+      yPercent:100
+    });
+  </script> -->

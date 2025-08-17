@@ -9,6 +9,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.13.2"
+    "astro": "^5.13.2",
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.2"
   }
 }

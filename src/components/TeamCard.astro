@@ -1,0 +1,14 @@
+---
+const {
+  image = "https://images.pexels.com/photos/11141936/pexels-photo-11141936.jpeg",
+  name = "Team Member",
+  role = "Role"
+} = Astro.props;
+
+import '../styles/global.css'
+---
+<div class="flex flex-col items-start max-w-full cursor-pointer">
+  <img src={image} alt={name} class="w-full aspect-[1/1.2] ease-out object-cover mb-2 font-satoshi hover:transform hover:scale-105 transition-transform duration-400" />
+  <h3 class="text-2xl font-semibold text-gray-900 mb-0.5 font-libert">{name}</h3>
+  <p class="text-gray-500 text-xl font-medium">{role}</p>
+</div>

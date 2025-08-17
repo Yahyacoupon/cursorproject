@@ -1,6 +1,11 @@
 ---
 import "../styles/global.css";
 import Nav from "../components/Nav.astro";
+
+const {
+	title = "Welcome page",
+} = Astro.props
+
 ---
 <!doctype html>
 <html lang="en">
@@ -9,7 +14,7 @@ import Nav from "../components/Nav.astro";
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{title}</title>
 	</head>
 	<body>
 		<Nav />
@@ -25,3 +30,5 @@ import Nav from "../components/Nav.astro";
 		height: 100%;
 	}
 </style>
+
+

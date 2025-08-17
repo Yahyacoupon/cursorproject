@@ -4,10 +4,34 @@ import HeroSection from '../components/HeroSection.astro';
 ---
 
 <Layout>
-    <HeroSection
-        title="Our Products"
-        description="We are a team of developers who are passionate about creating beautiful and functional websites."
-        buttonText="See in Action"
-        buttonLink="/products"
-    />
+    <HeroSection />
+    <section class="h-screen w-full bg-black text-white flex justify-center items-center">
+        <h1 class="main-title">Welcomee to products</h1>
+    </section>
+
+    <!--Intro section -->
+    <section class="min-h-screen w-full p-8 text-gray-800 relative">
+        <div class="lines-bg-wrap absolute inset-0 top-[0%] flex flex-col gap-[4rem] justify-end">
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+            <div class="bg-line h-[1px] w-full bg-black/10"></div>
+        </div>
+        <div class="container flex flex-col justify-between w-full h-screen relative z-10">
+            <h2 class="font-satoshi text-[5vw] tracking-tight leading-[1.1]">We are a studio of <span class="opacity-50">arhitecects, designers</span> creating spaces that inspire nature, minimalism and style for luxury brands</h2>
+            <div class="image-wrapper w-full flex justify-between items-end flex-row-reverse relative">
+                <div class="image-left grayscale-100 w-[300px] bg-[url('https://images.pexels.com/photos/4067759/pexels-photo-4067759.jpeg')] aspect-[1/1.2] bg-center bg-cover"></div>
+                <div class="image-left grayscale-100 w-[200px] bg-[url('https://images.pexels.com/photos/26756095/pexels-photo-26756095.jpeg')] aspect-square bg-center bg-cover"></div>
+            </div>
+        </div>
+    </section>
 </Layout>
+
+<script>
+    import gsap from "gsap"
+
+    gsap.from(".main-title", {yPercent:100,  duration:0.8, ease:"back.inOut"})
+</script>

@@ -3,13 +3,41 @@
 /* Custom font import*/
 @font-face{
     font-family: 'Satoshi', sans-serif;
-    src: url('../Satoshi-Variable.ttf') format('truetype');
+    src: url('/public/Satoshi-Variable.woff2');
+}
+
+@font-face {
+  font-family: "Libertinus";
+  src: url("/fonts/LibertinusSerif-Regular.ttf") format("truetype");
 }
 
 
 /* Global styles */
 
+
+.font-satoshi{
+    font-family: "Satoshi", sans-serif;
+}
+
+.font-libert{
+    font-family: "Libertinus", sans-serif;
+}
+
 h1{
   @apply text-[6vw] font-bold tracking-tighter;
   font-family: 'Satoshi', sans-serif;
+}
+
+.heading-2{
+    @apply text-[6vw] font-medium tracking-tight;
+    font-family: 'Satoshi', sans-serif;
+}
+
+.container-large{
+    max-width: 80rem;
+    @apply mx-auto
+}
+
+.spacer-large{
+    @apply h-[8rem]
 }
