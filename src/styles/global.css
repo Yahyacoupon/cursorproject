@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Custom font import*/
+@font-face{
+    font-family: 'Satoshi', sans-serif;
+    src: url('../Satoshi-Variable.ttf') format('truetype');
+}
+
+
+/* Global styles */
+
+h1{
+  @apply text-[6vw] font-bold tracking-tighter;
+  font-family: 'Satoshi', sans-serif;
+}

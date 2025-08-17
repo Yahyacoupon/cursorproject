@@ -1,0 +1,23 @@
+---
+import HeroSection from '../components/HeroSection.astro';
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<HeroSection 
+		title="Creative development in on, Welcome"
+		description="We are changing the way yout think about development by using modern tools and techniques."
+		buttonText="See in Action"
+		buttonLink="https://google.com/"
+	/>
+	<Welcome 
+		title="Hello Astro!"
+		description="Build fast websites with ease. This is a custom description passed as a prop."
+		buttonText="Get Started"
+		buttonLink="https://google.com/"
+	/>
+</Layout>

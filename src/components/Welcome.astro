@@ -1,0 +1,18 @@
+---
+const {
+  title = "Welcome to Astro!",
+  description = "This is a customizable welcome section. Edit the props to change the content.",
+  buttonText = "Learn More",
+  buttonLink = "https://docs.astro.build"
+} = Astro.props;
+import astroLogo from '../assets/astro.svg';
+import bgImage from '../assets/background.svg';
+---
+
+<div class="flex flex-col items-center justify-center h-screen text-center">
+  <img src={astroLogo.src} alt="Astro Logo" class="w-10 h-10 mb-4" />
+  <img src={bgImage.src} alt="Background Image" class="w-[5rem] h-[5rem] object-cover mb-6" />
+  <h2 class="text-3xl font-bold mb-2">{title}</h2>
+  <p class="text-lg mb-4">{description}</p>
+  <a href={buttonLink} target="_blank" rel="noopener noreferrer" class="px-6 py-2 bg-blue-600 text-white rounded-full font-semibold shadow hover:bg-blue-700 transition">{buttonText}</a>
+</div>
